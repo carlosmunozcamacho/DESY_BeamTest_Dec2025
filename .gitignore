@@ -1,0 +1,38 @@
+# Compiled code and ROOT/ACLiC products
+/build/
+*.o
+*.so
+*.d
+*_C_ACLiC_dict_rdict.pcm
+*_C.d
+
+# Beam data and generated analysis products
+/data/
+/outputs/
+*.root
+*.pdf
+*.png
+*.svg
+
+# Python environments and caches
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ROOT, editor, and operating-system scratch files
+.root_hist
+*~
+\#*\#
+.#*
+.DS_Store
+
+# Local logs and scratch areas
+*.log
+/scratch/
+/release_check/
+
+# Frozen reference interfaces are text CSV files.  ROOT data and
+# generated graphics remain ignored even beneath reference/.

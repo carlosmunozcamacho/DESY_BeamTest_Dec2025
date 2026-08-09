@@ -1,0 +1,7 @@
+# Runtime dependencies for the Python diagnostics and validation studies.
+# These lower bounds match the APIs used by the code; the exact environment
+# used for repository validation is recorded in docs/REPRODUCIBILITY.md.
+numpy>=1.21,<2.0
+scipy>=1.8,<2.0
+pandas>=1.4,<3.0
+matplotlib>=3.5,<4.0
