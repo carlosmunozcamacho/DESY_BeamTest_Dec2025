@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Analysis of the December 2025 EEEMCal Beam Test at DESY"
+version: 1.0.0
+license: "MIT"
+type: software
+abstract: "Analysis code for the December 2025 beam test of the ePIC EEEMCal prototype at DESY."
+message: "If you use this software, please cite it as below."
+authors:
+- given-names: Carlos
+  family-names: Muñoz Camacho
+keywords:
+- ePIC
+- EIC
+- EEEMCal
+- calorimetry
+- beam test
+- DESY
