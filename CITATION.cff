@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 title: "Analysis of the December 2025 EEEMCal Beam Test at DESY"
 version: 1.0.0
+doi: 10.5281/zenodo.21859338
+url: https://github.com/carlosmunozcamacho/DESY_BeamTest_Dec2025
 license: "MIT"
 type: software
 abstract: "Analysis code for the December 2025 beam test of the ePIC EEEMCal prototype at DESY."
